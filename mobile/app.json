@@ -23,8 +23,11 @@
       "predictiveBackGestureEnabled": false,
       "permissions": [
         "ACCESS_COARSE_LOCATION",
-        "ACCESS_FINE_LOCATION"
-      ]
+        "ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ],
+      "package": "com.prateek1906team.proximitychat"
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -36,6 +39,11 @@
           "locationWhenInUsePermission": "Proximity Chat uses your approximate zone to connect you with people within ~50 meters. Your exact location is never shown or saved."
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "27c045d9-e1ae-4560-afa5-827a9f48bdc5"
+      }
+    }
   }
 }
