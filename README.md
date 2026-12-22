@@ -1,4 +1,4 @@
-# Proximity Chat (Phase 3 — Redis & Cloud Ready)
+# Proximity Chat 
 
 Hyperlocal, anonymous mobile group chat for people within a ~40–50m radius using **H3 Resolution 10** cells, **Socket.io**, **Upstash Redis**, **Render**, and **Expo Go** (React Native + TypeScript).
 
